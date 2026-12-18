@@ -11,7 +11,7 @@ const targetBrowser = process.env.BROWSER || 'chromium';
 const allProjects = [
   {
     name: 'chromium',
-    use: { ...devices['Desktop Chrome'] },
+    use: { channel: 'chrome', headless: true },
   },
   {
     name: 'firefox',
